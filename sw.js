@@ -1,4 +1,4 @@
-const id='japan-guide-c43c52ec90',home=new URL('./index.html',self.location).href;
+const id='japan-guide-4faeb24091',home=new URL('./index.html',self.location).href;
 self.oninstall=e=>e.waitUntil(caches.open(id).then(c=>c.add(home)).then(()=>self.skipWaiting()));
 self.onactivate=e=>e.waitUntil(caches.keys().then(a=>Promise.all(a.filter(x=>x.startsWith('japan-')&&x!==id).map(x=>caches.delete(x)))).then(()=>clients.claim()));
 self.onfetch=e=>{
